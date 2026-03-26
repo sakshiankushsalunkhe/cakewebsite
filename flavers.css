@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+body{
+    background: #fdc4da;
+}
+header{
+    display: flex;
+    background-color: #bf6286;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid #aea7a7 ;
+}
+
+
+.nav_bar{
+    display: flex;
+    min-width: 500px;
+    justify-content: space-evenly;
+    margin: 20%;
+
+
+}
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    justify-content: space-between;
+    padding: 25px 0 ;
+    border-bottom:5px solid  #ffffff;
+    
+
+}
+.nav_bar a:hover{
+    border-bottom:4px solid  #fa4573;
+
+}
+
+.home_img{
+    height: 50px;
+    width: 50px;
+    margin: 40px;
+}
+h3{
+    color: white;
+}
+table{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+.img_fond{
+    height: 400px;
+    width: 400px;
+    color: #fa4573;
+}
+footer {
+    background-color: #bf6286;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    
+    width: 100%;
+    bottom: 0;
+}
+h1{
+    padding: 30px;
+    color: rgb(73, 13, 57);
+   
+}
+.img_fond:hover{
+    transform: scale(1.1);
+    
+}
+.rating{
+
+    font-size: 12px;
+    font-weight: 700;
+}
+.company_name{
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+}
+.item_name{
+    color: #535766;
+    font-size: 14px;
+    line-height: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 400;
+    display: block;
+
+}
+.price{
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 15px;
+    color: #282c3f;
+    white-space: nowrap;
+
+}
+.current-price{
+    font-size: 14px;
+    font-weight: 700;
+    color: #282c3f;
+
+}
+.original-price{
+    text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+
+}
+.discount{
+    color:#ff905a;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+
+}
+.btn-add-bag{
+    font-size: 18px;
+    margin-top: 8px;
+    
+    width: 100%;
+    background-color: lightgreen;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 10px;
+
+}
+

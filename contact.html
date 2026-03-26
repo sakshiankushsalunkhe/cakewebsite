@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <style>
+        i{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration:none;
+    justify-content:right;
+    text-align: right;
+}
+i a{
+    text-decoration: none;
+    text-align: right;
+}
+        *{
+            margin: 0%;
+            padding: 0%;
+        }
+        .container {
+            width: 90%;
+            max-width: 800px;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        p {
+            text-align: center;
+            color: #666;
+        }
+        form {
+            margin-top: 20px;
+        }
+        label {
+            display: block;
+            margin: 10px 0 5px;
+            color: #555;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color:blue
+        }
+
+header{
+    display: flex;
+    background-color: #0c749a;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid #aea7a7 ;
+}
+
+.nav_bar{
+    display: flex;
+    min-width: 500px;
+    justify-content: space-evenly;
+    margin: 20%;
+}
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    justify-content: space-between;
+    padding: 25px 0 ;
+    border-bottom:5px solid  #ffffff;
+}
+.nav_bar a:hover{
+    border-bottom:4px solid   #0c749a;
+}
+
+.home_img{
+    height: 50px;
+    width: 50px;
+    margin: 40px;
+}
+h3{
+    color: white;
+}
+
+body {
+    font-family: Assistant, Arial;
+    background-color: #fcb2ce;
+}
+
+.navbar {
+    overflow: hidden;
+    background-color:  #0c749a;
+}
+
+.navbar a {
+    float: left;
+    font-size: 16px;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.dropdown {
+    float: left;
+    overflow: hidden;
+    text-align: center;
+    margin: 13px;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #0c749a;
+    min-width: 160px;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 13px 16px;
+    display: block;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+    </style>
+</head>
+
+<body style="background-color: #aefffb;">
+
+<header>
+    <img class="home_img" src="logo2.jpg">
+    <h3>__DEEZE_</h3><h3>_CAKE_</h3><h3>_STUDIO__</h3>
+    <img class="home_img" src="logo2.jpg">
+
+    <nav class="nav_bar">
+        <a href="main.html">Home</a>
+        <a href="our story.html">Our Story</a>
+
+        <div class="navbar">
+            <div class="dropdown">
+                <a href="#">Menu</a>
+                <div class="dropdown-content">
+                    <a href="Birthday.html">Birthday cakes</a>
+                    <a href="forver.html">My forever</a>
+                    <a href="engagment.html">engagement cake</a>
+                </div>
+            </div>
+        </div>
+
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<center><br><br>
+
+<div class="container">
+    <h1>Contact Us</h1>
+    <p>We'd love to hear from you!</p>
+
+    <form action="submit_form.php" method="post">
+
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Message:</label>
+        <textarea name="message" rows="6" required></textarea>
+
+        <!-- ✅ FIXED BUTTON -->
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+</center>
+
+</body>
+</html>

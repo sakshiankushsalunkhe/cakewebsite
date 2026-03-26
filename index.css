@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+body{
+    background: #5fe3ed;
+}
+header{
+    display: flex;
+    background-color: #0c749a;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid #aea7a7 ;
+}
+
+
+.nav_bar{
+    display: flex;
+    min-width: 500px;
+    justify-content: space-evenly;
+    margin: 20%;
+
+
+}
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    justify-content: space-between;
+    padding: 25px 0 ;
+    border-bottom:5px solid  #ffffff;
+    
+
+}
+.nav_bar a:hover{
+    border-bottom:4px solid  #09cee0;
+
+}
+
+.home_img{
+    height: 50px;
+    width: 50px;
+    margin: 40px;
+}
+h3{
+    color: white;
+}
+.banner_container{
+    margin:0 ;
+}
+
+.banner_image{
+width: 100%;
+}
+.category_heading{
+    text-transform: capitalize;
+    color: #3e4152;
+    letter-spacing: .15em;
+    font-size: 1.8em;
+    margin: 50px 0 10px 30px;
+    max-height: 5em;
+    font-weight: 700;
+    padding: 30px;
+}
+.front_img{
+    height: 600px;
+    width: 600px;
+}
+.front_img:hover{
+    transform: scale(1.1);
+    
+}
+footer {
+    background-color: #0c749a;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    
+    width: 100%;
+    bottom: 0;
+}
+#logo{
+    border-radius: 245px;
+}
+.ice{
+    height: 60px;
+    width: 60px;
+    border-radius: 225px;
+}
+i{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration:none;
+    
+    justify-content:right;
+    
+    text-align: right;
+
+    
+}
+i a{
+    text-decoration: none;
+    text-align: right;
+}
+.rating{
+
+    font-size: 12px;
+    font-weight: 700;
+}
+.company_name{
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1;
+    color: #282c3f;
+    margin-bottom: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+}
+.item_name{
+    color: #535766;
+    font-size: 14px;
+    line-height: 1;
+    margin-bottom: 0;
+    margin-top: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 400;
+    display: block;
+
+}
+.price{
+    margin-top: 10px;
+    font-size: 14px;
+    line-height: 15px;
+    color: #282c3f;
+    white-space: nowrap;
+
+}
+.current-price{
+    font-size: 14px;
+    font-weight: 700;
+    color: #282c3f;
+
+}
+.original-price{
+    text-decoration: line-through;
+    color: #7e818c;
+    font-weight: 400;
+    margin-left: 5px;
+    font-size: 12px;
+
+}
+.discount{
+    color:#ff905a;
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 5px;
+
+}
+.btn-add-bag{
+    font-size: 18px;
+    margin-top: 8px;
+    
+    width: 100%;
+    background-color: lightgreen;
+    border: none;
+    padding: 5px 15px;
+    border-radius: 10px;
+
+}

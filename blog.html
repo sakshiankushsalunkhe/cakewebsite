@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSP ice-cream</title>
+    <style>
+        i{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration:none;
+    
+    justify-content:right;
+    
+    text-align: right;
+
+    
+}
+i a{
+    text-decoration: none;
+    text-align: right;
+}
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f8f9fa;
+            overflow-y: auto;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 10px; 
+            justify-content: center;
+        }
+        
+        .container {
+            position: relative;
+            width: 300px;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+        .image {
+            width: 100%;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+        .caption {
+            position: absolute;
+            bottom: 0;
+            width: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            text-align: center;
+            padding: 10px;
+            word-wrap: break-word;
+            box-sizing: border-box; 
+            font-size: 18px;
+            transition: background-color 0.3s ease, color 0.3s ease;
+          
+        }
+        .container:hover .image {
+            transform: scale(1.1);
+        }
+        .container:hover .caption {
+            background-color: rgba(0, 0, 0, 0.8);
+            color: #ffeb3b;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(132, 224, 236);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+    
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+}
+body{
+    background: #f9c8db;
+}
+header{
+    display: flex;
+    background-color:  #0c749a;
+    height: 80px;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom:1px solid #aea7a7 ;
+}
+
+
+.nav_bar{
+    display: flex;
+    min-width: 500px;
+    justify-content: space-evenly;
+    margin: 20%;
+
+
+}
+.nav_bar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    justify-content: space-between;
+    padding: 25px 0 ;
+    border-bottom:5px solid  #ffffff;
+    
+
+}
+.nav_bar a:hover{
+    border-bottom:4px solid   #0c749a;
+
+}
+
+.home_img{
+    height: 50px;
+    width: 50px;
+    margin: 40px;
+}
+h3{
+    color: white;
+}
+footer {
+    background-color:  #0c749a;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    
+    width: 100%;
+    bottom: 0;
+}
+body {
+          
+          font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+          background-color: #8edfed;
+              }
+              
+              .navbar {
+                overflow: hidden;
+                background-color: #0c749a;
+              }
+        
+        .navbar a {
+          float: left;
+          font-size: 16px;
+          color: white;
+          text-align: center;
+          padding: 14px 16px;
+          text-decoration: none;
+        }
+        
+        .dropdown {
+          float: left;
+          overflow: hidden;
+          text-align: center;
+          margin: 13px;
+
+        }
+        
+        .dropdown .dropbtn {
+          font-size: 16px;  
+          border: none;
+          outline: none;
+          color: white;
+          padding: 14px 16px;
+          background-color: inherit;
+          background-color: #0c749a;
+          font-family: inherit;
+          margin: 0;
+        }
+        
+        .navbar a:hover, .dropdown:hover .dropbtn {
+            background-color: #0c749a;
+        }
+        
+        .dropdown-content {
+          display: none;
+          position: absolute;
+          background-color:  #0c749a;
+          min-width: 160px;
+          box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+          z-index: 1;
+        }
+        
+        
+        .dropdown-content a {
+          float: none;
+          color: black;
+          padding: 13px 16px;
+          text-decoration: none;
+          display: block;
+          text-align: left;
+        }
+        
+        .dropdown-content a:hover {
+          background-color: #ddd;
+        }
+        
+        .dropdown:hover .dropdown-content {
+          display: block;
+        }
+        .dropdown a{
+          text-align: center;
+        }
+        table{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+.img_fond{
+    height: 400px;
+    width: 400px;
+    color: #0c749a;
+}
+        </style>
+</head>
+<body style="color: black;"><center>
+    <header>
+        <img class="home_img" src="logo2.jpg" alt="photo1">
+        
+        <h3>__DEEZE_</h3><h3>_CAKE_</h3><H3>_STUDIO__</H3>
+        <img  class="home_img" src="logo2.jpg" alt="photo2">
+         <nav class="nav_bar">
+            <a href="main.html">Home</a>
+            <a href="our story.html">Our Story</a>
+            <div class="navbar">
+                <div class="dropdown">
+                    <a href="#">Menu</a>
+                  <div class="dropdown-content">
+                    <a href="#">Menu</a>
+                    <a href="Birthday.html">Birthday cakes</a>
+                    <a href="forver.html">My forever</a>
+                    <a href="engagment.html">engagment cake</a>
+                    <a href="festival.html">festival's cakes </a>
+                    <a href="anniversary.html">anniversary cakes</a>
+                    <a href="chocolate.html">chocolate cakes</a>
+                    <a href="barbi doll.html">Barbi Doll</a>
+                    <a href="pestry.html">pastry</a>
+                    
+                  </div>
+                </div> 
+              </div>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact Us</a>
+            
+        </nav>
+        </header>
+    <div class="grid">
+        
+        <div class="container"><br><br>
+            <img src="04.jpg" alt="Ice Cream 1" class="image">
+            <div class="caption">“Make every birthday unforgettable with our signature Birthday Cakes — beautifully iced, deliciously moist, and customized to your style!”</div>
+        </div>
+        <div class="container"><br><br>
+            <img src="forever4.jpg" alt="Ice Cream 2" class="image">
+            <div class="caption">“Sweet like your love — ‘My Forever’ Cakes to celebrate your special bond with your soulmate!”
+            </div>
+        </div>
+        <div class="container"><br><br>
+            <img src="engagment1.jpg" alt="Ice Cream 3" class="image">
+            <div class="caption">“Sweet like your love — our Engagement Cakes celebrate the special bond you share and the beautiful journey ahead!”
+            </div>
+        </div>
+        <div class="container"><br><br>
+            <img src="festival5.jfif" alt="Ice Cream 4" class="image">
+            <div class="caption">“Festive delights baked fresh for every celebration — bright, joyful, and filled with flavor. Bring home sweetness this festival season!”</div>
+        </div>
+        <div class="container">
+            <img src="anniversary8.jfif"  alt="Ice Cream 5" class="image">
+            <div class="caption">"“Celebrate your everlasting love with our elegant Anniversary Cakes — crafted with love to match your story!”</div>
+        </div>
+        <div class="container">
+            <img src="chocolate2.jpg" alt="Ice Cream 6" class="image">
+            <div class="caption">“Rich, creamy, and decadently chocolaty! Our Chocolate Cakes are the ultimate treat for true chocoholics.”
+            </div>
+        </div>
+        <div class="container">
+            <img src="barbi6.jpg" alt="Ice Cream 7" class="image">
+            <div class="caption">“Dreamy Barbie Doll Cakes with stunning designs and vibrant colors — a princess treat for your little star!”</div>
+        </div>
+        <div class="container">
+            <img src="pastry2.jfif" alt="Ice Cream 8" class="image">
+            <div class="caption">“Freshly baked pastries — from classic cream-filled to fruit-topped delights! Perfect with your chai or coffee.”</div>
+        </div>
+        
+        </div>
+        <br><br>
+    </div>
+   <footer><br><br>    
+        
+              
+              <div style="display: flex; gap: 15px;">
+                  &nbsp;&nbsp;<a href="Birthday.html"><img src="instagram png.jpg" alt="Instagram" style="width: 30px; height: 30px; border-radius: 50%;" ></a> &nbsp;&nbsp;
+                  <img src="facebook png.webp" alt="Facebook" style="width: 30px; height: 30px;"> &nbsp;&nbsp;
+                  <img src="telegram png.webp" alt="Telegram" style="width: 30px; height: 30px;"> &nbsp;&nbsp;
+                  <img src="twitter-icon-free-png.webp" alt="Telegram" style="width: 30px; height: 30px;"> &nbsp;&nbsp;
+              </div>
+  
+          
+          &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  
+             <i><a style="color: white;" href="main.html">Home</a></i>&nbsp;&nbsp;&nbsp;
+          <i><a style="color: white;" href="our story.html">Our Story</a></i>&nbsp;&nbsp;&nbsp;
+          <i><a style="color: white;" href="blog.html">Blog</a></i>&nbsp;&nbsp;&nbsp;
+          <i><a style="color: white;" href="contact.html">Contact</a></i><br>&nbsp;&nbsp;&nbsp;<br>
+            <p><b>phone:</b>   +91 7414979523</p>
+<br>
+            <p><b>Email : </b>  Deezecakestudio@gmail.com</p>
+            <br>
+            <p>&copy; 2025 Sweet Treats Deeze Cake Studio | All Rights Reserved</p><br><br>
+        </footer>
+    
+        </center>
+</body>
+</html>
+
